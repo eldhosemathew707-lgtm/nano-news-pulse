@@ -1,5 +1,23 @@
 [
     {
+        "title": "Structural plasticity of a dissipative neuromorphic material enables temporal information processing",
+        "link": "https://www.nature.com/articles/s41565-026-02333-8",
+        "source": "Nature Nanotechnology",
+        "date": "Latest"
+    },
+    {
+        "title": "Shape-adaptive bioelectronics via reversible solid\u2013liquid transitions",
+        "link": "https://www.nature.com/articles/s41565-026-02318-7",
+        "source": "Nature Nanotechnology",
+        "date": "Latest"
+    },
+    {
+        "title": "Stimuli-responsive delivery of pathogen-primed vesicles across the lung barrier reduces intracellular mycobacterial infection",
+        "link": "https://www.nature.com/articles/s41565-026-02332-9",
+        "source": "Nature Nanotechnology",
+        "date": "Latest"
+    },
+    {
         "title": "Supramolecular protein block copolymers encode presynaptic active-zone nanolattices",
         "link": "https://www.nature.com/articles/s41565-026-02340-9",
         "source": "Nature Nanotechnology",
@@ -30,82 +48,88 @@
         "date": "Latest"
     },
     {
-        "title": "Four-dimensional X-ray nano-holotomography reveals multiscale chemomechanics in composite graphite\u2013silicon battery electrodes",
-        "link": "https://www.nature.com/articles/s41565-026-02327-6",
-        "source": "Nature Nanotechnology",
-        "date": "Latest"
-    },
-    {
-        "title": "Antireflective bilayer metasurfaces with complete wavefront control",
-        "link": "https://www.nature.com/articles/s41565-026-02330-x",
-        "source": "Nature Nanotechnology",
-        "date": "Latest"
-    },
-    {
-        "title": "A pluripotent source of immune tolerance",
-        "link": "https://www.nature.com/articles/s41565-026-02291-1",
-        "source": "Nature Nanotechnology",
-        "date": "Latest"
-    },
-    {
-        "title": "Tendon\u2010Inspired High\u2010Stiffness Adhesive Hydrogel Coating Enabling Efficient Micro\u2010Bubble Release in High\u2010Current Hydrogen Evolution",
-        "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76940?af=R",
+        "title": "Correction to \u201cChirality Engineering and Properties in Two\u2010Dimensional Layered Materials\u201d",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76986?af=R",
         "source": "Wiley: Small: Table of Contents",
-        "date": "Sat, 28 Nov 2026 00:49:45 -0800"
+        "date": "Mon, 30 Nov 2026 00:04:55 -0800"
     },
     {
-        "title": "Dual Synergy of Pr Single Atoms and In Situ Oxygen Vacancies Enables Interfacial Water Reorganization and Pathway Switching Toward Efficient Nitrate\u2010to\u2010Ammonia Electrosynthesis",
-        "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76870?af=R",
+        "title": "Pyroptotic Extracellular Vesicles: A Novel Dual\u2010Action Cancer Vaccine for Enhanced Immunotherapy",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76837?af=R",
         "source": "Wiley: Small: Table of Contents",
-        "date": "Sat, 28 Nov 2026 00:46:46 -0800"
+        "date": "Sun, 29 Nov 2026 22:51:24 -0800"
     },
     {
-        "title": "Predicting the Optical Response Properties of Single\u2010Walled Carbon Nanotubes Using a Combined Quantum Mechanics and Machine Learning Approach",
-        "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76793?af=R",
+        "title": "Fluorinated Composite Solid Electrolyte Containing Functionalized 2D\u2010Boron Nitride for High\u2010Performance Solid\u2010State Lithium Batteries",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76921?af=R",
         "source": "Wiley: Small: Table of Contents",
-        "date": "Sat, 28 Nov 2026 00:43:55 -0800"
+        "date": "Sun, 29 Nov 2026 22:49:44 -0800"
     },
     {
-        "title": "Tellurium\u2010Induced Amorphization of NiMoO4 for High\u2010Energy Supercapattery\u2010Type Asymmetric Supercapacitors",
-        "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76895?af=R",
+        "title": "Multifunctional Fluorescent Polyurethane Films: Photothermal\u2010Induced Shape Memory and Self\u2010Healing Abilities for Programmable Encryption",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76925?af=R",
         "source": "Wiley: Small: Table of Contents",
-        "date": "Sat, 28 Nov 2026 00:41:25 -0800"
+        "date": "Sun, 29 Nov 2026 22:43:42 -0800"
     },
     {
-        "title": "Hierarchical BiVO4/BiOBr Heterostructures With Tandem Fields for Efficient Piezocatalytic H2O2 Synthesis and In Situ Applications",
-        "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76970?af=R",
+        "title": "Tuning Ferroelectric Domain Configuration of BaTiO3 Ceramics by SnO2 to Achieve a Balance Between High Piezoelectric Coefficient and Curie Temperature",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76826?af=R",
         "source": "Wiley: Small: Table of Contents",
-        "date": "Sat, 28 Nov 2026 00:35:36 -0800"
+        "date": "Sun, 29 Nov 2026 22:40:58 -0800"
     },
     {
-        "title": "Water\u2010Assisted Superwetting Janus Mesh with Loss\u2010less Unidirectional Water Transport Property for Efficient Fog Harvest",
-        "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76913?af=R",
+        "title": "Anisotropic CuBiSCl2 Colloidal Nanocrystals: Solution Synthesis, Localized\u2010State Emission, and Photodetection",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76803?af=R",
         "source": "Wiley: Small: Table of Contents",
-        "date": "Sat, 28 Nov 2026 00:31:49 -0800"
+        "date": "Sun, 29 Nov 2026 22:33:46 -0800"
     },
     {
-        "title": "Multiscale Charge\u2010Transport Engineering in SnCo2O4/FeVO4 Heterostructures for Bifunctional Photoelectrochemical Water Splitting",
-        "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76946?af=R",
+        "title": "Site\u2010Selective Al Grafting on MgO Modulates Nickel\u2013Support Interaction for Stable and Promoted Dry Reforming of Methane",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76923?af=R",
         "source": "Wiley: Small: Table of Contents",
-        "date": "Fri, 27 Nov 2026 23:49:27 -0800"
+        "date": "Sun, 29 Nov 2026 22:29:06 -0800"
     },
     {
-        "title": "Dual\u2010AND\u2010Gated OR Logic in Hollow Polymeric Vesicles for On\u2010Demand Drug Release",
-        "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76938?af=R",
+        "title": "Cation\u2010Selective Na+/Mn2+ Chemistry Enabling a 1.3\u00a0V Aqueous Mn Metal Battery With a Na4Fe3(PO4)2(P2O7) Cathode",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76990?af=R",
         "source": "Wiley: Small: Table of Contents",
-        "date": "Fri, 27 Nov 2026 23:44:26 -0800"
+        "date": "Sun, 29 Nov 2026 22:23:43 -0800"
     },
     {
-        "title": "Laser\u2010Induced Self\u2010Sustained Growth of Patterned CuO Micro/Nanostructures for Integrated Optoelectronics",
-        "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76951?af=R",
+        "title": "Nanoscale Fluorescence Thermometry: Probes, Recent Advances, and Emerging Directions",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76976?af=R",
         "source": "Wiley: Small: Table of Contents",
-        "date": "Fri, 27 Nov 2026 23:42:38 -0800"
+        "date": "Sun, 29 Nov 2026 22:22:50 -0800"
     },
     {
-        "title": "Correction to \u201cStrong Oxide\u2010Support Interaction (SOSI): Engineering Interfacial Microenvironments for Advanced Catalysis\u201d",
-        "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76440?af=R",
+        "title": "Plasma\u2010Catalytic Methane Pyrolysis for Efficient Co\u2010Production of Small\u2010Diameter SWCNTs and Hydrogen",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76981?af=R",
         "source": "Wiley: Small: Table of Contents",
-        "date": "Fri, 27 Nov 2026 23:39:03 -0800"
+        "date": "Sun, 29 Nov 2026 22:14:53 -0800"
+    },
+    {
+        "title": "Single laser treatment makes oxide semiconductors faster and more stable",
+        "link": "https://www.nanowerk.com/nanotechnology-news3/newsid=70695.php?utm_source=rss&utm_medium=rss",
+        "source": "Nanowerk Nanotechnology and Emerging Technologies News",
+        "date": "Mon, 30 Nov 2026 11:23:11 GMT"
+    },
+    {
+        "title": "Single-atom substitution boosts organic infrared photodetector efficiency eightfold",
+        "link": "https://www.nanowerk.com/nanotechnology-news3/newsid=70694.php?utm_source=rss&utm_medium=rss",
+        "source": "Nanowerk Nanotechnology and Emerging Technologies News",
+        "date": "Mon, 30 Nov 2026 11:15:34 GMT"
+    },
+    {
+        "title": "Simpler superconducting circuits overcome a longstanding limitation in quantum sensing",
+        "link": "https://www.nanowerk.com/nanotechnology-news3/newsid=70693.php?utm_source=rss&utm_medium=rss",
+        "source": "Nanowerk Nanotechnology and Emerging Technologies News",
+        "date": "Mon, 30 Nov 2026 11:05:23 GMT"
+    },
+    {
+        "title": "Atomic layer vibrations reveal unexpectedly low elastic limits in van der Waals crystals",
+        "link": "https://www.nanowerk.com/nanotechnology-news3/newsid=70692.php?utm_source=rss&utm_medium=rss",
+        "source": "Nanowerk Nanotechnology and Emerging Technologies News",
+        "date": "Mon, 30 Nov 2026 10:57:31 GMT"
     },
     {
         "title": "Light-responsive materials: 3D structures created in one step",
@@ -142,30 +166,6 @@
         "link": "https://www.nanowerk.com/nanotechnology-news3/newsid=70686.php?utm_source=rss&utm_medium=rss",
         "source": "Nanowerk Nanotechnology and Emerging Technologies News",
         "date": "Thu, 26 Nov 2026 22:41:32 GMT"
-    },
-    {
-        "title": "Nanoscale water layers reveal design rules for seashell-inspired materials",
-        "link": "https://www.nanowerk.com/nanotechnology-news3/newsid=70685.php?utm_source=rss&utm_medium=rss",
-        "source": "Nanowerk Nanotechnology and Emerging Technologies News",
-        "date": "Thu, 26 Nov 2026 02:43:23 GMT"
-    },
-    {
-        "title": "Programmable DNA cubes self-assemble into record-sized 3D nanostructures",
-        "link": "https://www.nanowerk.com/nanotechnology-news3/newsid=70684.php?utm_source=rss&utm_medium=rss",
-        "source": "Nanowerk Nanotechnology and Emerging Technologies News",
-        "date": "Thu, 26 Nov 2026 02:34:16 GMT"
-    },
-    {
-        "title": "Machine learning identified the best structures for atomically thin metals",
-        "link": "https://www.nanowerk.com/nanotechnology-news3/newsid=70683.php?utm_source=rss&utm_medium=rss",
-        "source": "Nanowerk Nanotechnology and Emerging Technologies News",
-        "date": "Wed, 25 Nov 2026 23:26:08 GMT"
-    },
-    {
-        "title": "Electric fields rearrange graphene stacks and switch their electronic properties",
-        "link": "https://www.nanowerk.com/nanotechnology-news3/newsid=70682.php?utm_source=rss&utm_medium=rss",
-        "source": "Nanowerk Nanotechnology and Emerging Technologies News",
-        "date": "Wed, 25 Nov 2026 22:37:49 GMT"
     },
     {
         "title": "Scientists create stunning, non-fading paint without a single pigment",
@@ -228,6 +228,12 @@
         "date": "Sun, 15 Nov 2026 22:51:01 EST"
     },
     {
+        "title": "Nanocarrier Counters Chemotherapy-Induced Immune Resistance By Silencing CD200",
+        "link": "https://www.azonano.com/news.aspx?newsID=41919",
+        "source": "AZoNano.com",
+        "date": "Mon, 30 Nov 2026 11:16:00 -0500"
+    },
+    {
         "title": "Researchers Identify Nanoscale Design Strategies For Radiation-Resistant Nuclear Coatings",
         "link": "https://www.azonano.com/news.aspx?newsID=41918",
         "source": "AZoNano.com",
@@ -280,11 +286,5 @@
         "link": "https://www.azonano.com/news.aspx?newsID=41910",
         "source": "AZoNano.com",
         "date": "Mon, 23 Nov 2026 01:05:00 -0500"
-    },
-    {
-        "title": "Researchers Create MRI-Detectable Nanoparticle-Loaded Stem Cell Vesicles That Reduce Inflammatory Gene Expression",
-        "link": "https://www.azonano.com/news.aspx?newsID=41909",
-        "source": "AZoNano.com",
-        "date": "Fri, 20 Nov 2026 09:27:00 -0500"
     }
 ]
