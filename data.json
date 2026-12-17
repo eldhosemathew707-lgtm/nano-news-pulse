@@ -168,16 +168,34 @@
         "date": "Thu, 17 Dec 2026 06:59:47 GMT"
     },
     {
+        "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+        "source": "Nanotechnology News -- ScienceDaily",
+        "date": "Thu, 17 Dec 2026 00:50:58 EST"
+    },
+    {
         "title": "Diamonds aren\u2019t forever at eight times the speed of sound",
         "link": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
         "source": "Nanotechnology News -- ScienceDaily",
         "date": "Sun, 13 Dec 2026 23:16:38 EST"
     },
     {
+        "title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
+        "source": "Nanotechnology News -- ScienceDaily",
+        "date": "Thu, 17 Dec 2026 06:24:06 EST"
+    },
+    {
         "title": "Tiny wires that outperform copper could revolutionize computer chips",
         "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
         "source": "Nanotechnology News -- ScienceDaily",
         "date": "Mon, 14 Dec 2026 06:31:17 EST"
+    },
+    {
+        "title": "A clever physics trick could capture the sunlight that solar panels miss",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm",
+        "source": "Nanotechnology News -- ScienceDaily",
+        "date": "Wed, 16 Dec 2026 23:21:43 EST"
     },
     {
         "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
@@ -210,22 +228,10 @@
         "date": "Mon, 07 Dec 2026 04:43:30 EST"
     },
     {
-        "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
-        "source": "Nanotechnology News -- ScienceDaily",
-        "date": "Sun, 06 Dec 2026 17:57:23 EST"
-    },
-    {
-        "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
-        "source": "Nanotechnology News -- ScienceDaily",
-        "date": "Fri, 04 Dec 2026 18:09:11 EST"
-    },
-    {
-        "title": "A forgotten World War II invention inspires \u201csuper ice\u201d that rivals concrete in strength",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
-        "source": "Nanotechnology News -- ScienceDaily",
-        "date": "Tue, 01 Dec 2026 07:42:15 EST"
+        "title": "Ligand Control Yields Lead-Free Nanocrystals For Low-Voltage Resistive Memory",
+        "link": "https://www.azonano.com/news.aspx?newsID=41939",
+        "source": "AZoNano.com",
+        "date": "Thu, 17 Dec 2026 09:57:00 -0500"
     },
     {
         "title": "Advances in Solid-State Vibrational Circular Dichroism for Clay Mineral Systems",
@@ -280,11 +286,5 @@
         "link": "https://www.azonano.com/news.aspx?newsID=41930",
         "source": "AZoNano.com",
         "date": "Wed, 09 Dec 2026 09:55:00 -0500"
-    },
-    {
-        "title": "Nanoscale Characterization of Stress in Si Nanowires for Semiconductor Qubit Fabrication",
-        "link": "https://www.azonano.com/news.aspx?newsID=41929",
-        "source": "AZoNano.com",
-        "date": "Wed, 09 Dec 2026 05:55:00 -0500"
     }
 ]
